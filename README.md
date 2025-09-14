@@ -1,30 +1,52 @@
-# React + TypeScript + Vite
+# digi-products
 
-Este modelo fornece uma configuração mínima para fazer o React funcionar no Vite com HMR e algumas regras ESLint.
+## Descrição
 
-Atualmente, dois plugins oficiais estão disponíveis:
+O `digi-products` é uma aplicação web desenvolvida com React, TypeScript e Vite, ideal para criar, gerenciar e exibir produtos digitais de forma moderna e performática.
 
--   [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
--   [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Arquitetura
 
-## Build and Run
+- **Frontend:** React + TypeScript + Vite
+- **Estilização:** (Adicionar detalhes, ex: TailwindCSS, Styled Components, CSS Modules)
+- **Gerenciamento de estado:** (Adicionar detalhes, ex: Redux, Zustand, Context API)
+- **API:** (Adicionar detalhes caso haja integração com backend)
 
-Primeiro, você precisa ter o node instalado. O projeto foi criado com node v20.13.1.
+## Como executar localmente
 
-Você também pode utilizar o nvm para instalar as versões do node em:
+1. **Pré-requisitos**
+   - Node.js v20+ instalado
+   - npm ou yarn
 
-https://github.com/nvm-sh/nvm
+2. **Instalação**
+   ```bash
+   npm install
+   # ou
+   yarn install
+   ```
 
-Tendo o node instalado, faça a instalação das dependências:
+3. **Execução em modo desenvolvimento**
+   ```bash
+   npm run dev
+   # ou
+   yarn dev
+   ```
 
-`npm i`
+4. **Acesso**
+   - A aplicação estará disponível em: http://localhost:5173/
 
-Depois, basta rodar o projeto utilizando o comando:
+## Build para produção
+```bash
+npm run build
+# ou
+yarn build
+```
+Os arquivos otimizados estarão na pasta `dist/`.
 
-`npm run dev`
+## Observações
 
-Após isso, basta abrir o navegador no seguinte endereço:
+- Caso utilize variáveis de ambiente, configure o arquivo `.env` conforme a documentação interna.
+- Para detalhes sobre deploy e integrações, consulte as instruções específicas do projeto.
 
-http://localhost:5173/
+---
 
-Pronto!
+> **Nota:** Para dúvidas, sugestões ou contribuições, consulte a documentação interna ou entre em contato com o responsável técnico.
